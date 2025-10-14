@@ -1,0 +1,134 @@
+/*
+=================================================
+--- CSS MINIMALISTA E MELHORADO PARA O LOGIN ---
+=================================================
+*/
+
+/* --- Configuração da Página --- */
+.login-page-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fff; /* Fundo branco como na imagem */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- Card de Login Principal --- */
+.login-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* --- Ícone de Usuário --- */
+.icon-container {
+    width: 90px;
+    height: 90px;
+    background-color: var(--lilac-primary); /* Cor lilás da sua marca */
+    border-radius: 50%;
+    margin: 0 auto 1.5rem auto; /* Centraliza horizontalmente e adiciona espaço abaixo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 2.5rem; /* Tamanho do ícone */
+}
+
+/* --- Título e Subtítulo --- */
+.login-card .logo {
+    font-size: 2.2rem;
+    color: var(--lilac-primary);
+    margin-bottom: 0.5rem;
+}
+
+.login-card .login-subtitle {
+    color: #888;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+}
+
+/* --- Formulário e Campos de Input --- */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.login-form input {
+    width: 100%;
+    background-color: #111; /* Fundo preto como na imagem */
+    color: #fff;
+    border: none;
+    border-radius: 50px; /* Bordas bem arredondadas */
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form input::placeholder {
+    color: #999;
+}
+
+/* Efeito de foco para feedback visual */
+.login-form input:focus {
+    outline: none;
+    transform: scale(1.03); /* Leve zoom ao clicar */
+    box-shadow: 0 0 15px var(--lilac-light); /* Brilho suave na cor da marca */
+}
+
+
+/* --- Botão de Login --- */
+.login-btn {
+    width: 100%;
+    background-color: var(--lilac-primary);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+    background-color: var(--lilac-dark);
+    transform: scale(1.03);
+}
+
+/* --- Links Extras --- */
+.extra-links {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+.extra-links a {
+    color: #777;
+    text-decoration: none;
+    transition: color 0.2s;
+    padding: 0 0.5rem;
+}
+
+.extra-links a:hover {
+    color: var(--lilac-primary);
+}
+
+.extra-links .divider {
+    color: #ccc;
+}
+
+/* --- Classe de acessibilidade --- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
