@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Findress - Resultados da Busca</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="logo">Findress</h1>
+        
+        <div class="search-bar-header">
+            <input type="search" placeholder="Buscar por vestido, saia, blusa...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </div>
+        
+        <nav class="user-nav">
+            <a href="meu-armario.html" aria-label="Meu Armário"><i class="fa-solid fa-person-shelter"></i></a>
+            <a href="#" aria-label="Carrinho de Compras"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="#" aria-label="Perfil de Usuário"><i class="fa-regular fa-user"></i></a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="filters">
+            <h2>Filtros</h2>
+            <div class="filter-group">
+                <h3>Categoria</h3>
+                <ul>
+                    <li><a href="#" class="active">Casacos</a></li>
+                    <li><a href="#">Blusas</a></li>
+                    <li><a href="#">Calças</a></li>
+                    <li><a href="#">Shorts</a></li>
+                    <li><a href="#">Saias</a></li>
+                    <li><a href="#">Vestidos</a></li>
+                </ul>
+            </div>
+            <div class="filter-group">
+                <h3>Tamanho</h3>
+                <div class="size-options">
+                    <span class="active">P</span> <span>M</span> <span>G</span> <span>GG</span>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Faixa de Preço</h3>
+                <div class="price-inputs">
+                    <div class="price-input-group">
+                        <label for="min-price">Mínimo</label>
+                        <input type="number" id="min-price" placeholder="R$">
+                    </div>
+                    <div class="price-input-group">
+                        <label for="max-price">Máximo</label>
+                        <input type="number" id="max-price" placeholder="R$">
+                    </div>
+                </div>
+            </div>
+
+            <button class="apply-filters">Aplicar Filtros</button>
+        </aside>
+
+        <main class="results-section">
+            <div class="results-header">
+                <h1>Resultados da Busca</h1>
+                <p>8 itens encontrados</p>
+            </div>
+
+            <div class="results-grid">
+                </div>
+            
+            <nav class="pagination">
+                <a href="#" class="page-link prev"><i class="fas fa-chevron-left"></i></a>
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link next"><i class="fas fa-chevron-right"></i></a>
+            </nav>
+        </main>
+    </div>
+
+    <div class="look-builder-bar">
+        <div class="look-items">
+            <div class="item-placeholder"><i class="fa-solid fa-shirt"></i></div>
+            <div class="item-placeholder"><i class="fa-solid fa-person-dress"></i></div>
+            <div class="item-placeholder"><i class="fa-solid fa-shoe-prints"></i></div>
+        </div>
+        <div class="look-actions">
+            <input type="text" placeholder="Dê um nome para o seu look...">
+            <button class="save-look-btn">Salvar Look</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
